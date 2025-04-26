@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+
+{% block title %}ImgConvert - Free Online Image Converter & Compressor | Convert JPG, PNG, HEIC{% endblock %}
+
+{% block meta_description %}Convert and compress images online for free. Support for JPG, PNG, HEIC, WebP, and more. No registration required. Fast, secure, and easy to use.{% endblock %}
+
+{% block meta_keywords %}free image converter, online image converter, jpg to png converter, png to jpg converter, heic converter, image compressor, compress jpg, compress png{% endblock %}
+
+{% block extra_head %}
+<!-- Additional SEO Schema -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ImgConvert",
+    "url": "{{ request.url_root }}",
+    "potentialAction": {
+        "@type": "SearchAction",
+        "target": "{{ request.url_root }}search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+    }
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<div class="text-center max-w-4xl mx-auto">
+    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+        Free Online Image Converter & Compressor
+    </h1>
+    <p class="text-xl text-gray-600 mb-12">
+        Convert and compress your images instantly. No registration required.
+        Support for JPG, PNG, HEIC, WebP, and more formats.
+    </p>
+
+    <!-- Popular Tools Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <!-- JPG to PNG -->
+        <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+            <div class="text-blue-600 mb-4">
+                <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">JPG to PNG</h3>
+            <p class="text-gray-600 mb-4">Convert JPG images to PNG format with transparency support</p>
+            <a href="/convert/jpg-to-png" class="inline-block bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">Convert Now</a>
+        </div>
+
+        <!-- PNG to JPG -->
+        <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+            <div class="text-blue-600 mb-4">
+                <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">PNG to JPG</h3>
+            <p class="text-gray-600 mb-4">Convert PNG images to JPG format with quality control</p>
+            <a href="/convert/png-to-jpg" class="inline-block bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">Convert Now</a>
+        </div>
+
+        <!-- Compress Images -->
+        <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+            <div class="text-blue-600 mb-4">
+                <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4"></path>
+                </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Compress Images</h3>
+            <p class="text-gray-600 mb-4">Reduce file size while maintaining quality</p>
+            <a href="/compress/jpg" class="inline-block bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">Compress Now</a>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="bg-gray-100 rounded-xl p-8 mb-12">
+        <h2 class="text-3xl font-bold mb-8">Why Choose ImgConvert?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="text-center">
+                <div class="text-blue-600 mb-4">
+                    <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Lightning Fast</h3>
+                <p class="text-gray-600">Convert and compress images in seconds</p>
+            </div>
+            <div class="text-center">
+                <div class="text-blue-600 mb-4">
+                    <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">100% Secure</h3>
+                <p class="text-gray-600">Your files are automatically deleted after processing</p>
+            </div>
+            <div class="text-center">
+                <div class="text-blue-600 mb-4">
+                    <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">No Registration</h3>
+                <p class="text-gray-600">Start converting immediately, no sign-up required</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="mb-12">
+        <h2 class="text-3xl font-bold mb-8">How It Works</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex flex-col items-center">
+                <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mb-4">1</div>
+                <h3 class="text-xl font-semibold mb-2">Upload Files</h3>
+                <p class="text-gray-600">Select your images or drag & drop them</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mb-4">2</div>
+                <h3 class="text-xl font-semibold mb-2">Choose Options</h3>
+                <p class="text-gray-600">Select your desired format or compression level</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mb-4">3</div>
+                <h3 class="text-xl font-semibold mb-2">Download</h3>
+                <p class="text-gray-600">Get your converted images instantly</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
